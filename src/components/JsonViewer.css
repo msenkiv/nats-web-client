@@ -1,0 +1,67 @@
+.json-viewer {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.jv-line {
+  white-space: nowrap;
+}
+
+.jv-key { color: var(--accent-light); }
+.jv-colon { color: var(--text-secondary); }
+.jv-string { color: var(--green); word-break: break-all; white-space: pre-wrap; }
+.jv-number { color: var(--orange); }
+.jv-bool { color: var(--purple); }
+.jv-null { color: var(--red); font-style: italic; }
+.jv-bracket { color: var(--text-secondary); }
+
+.jv-preview {
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-style: italic;
+}
+
+.jv-length {
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-style: italic;
+}
+
+.jv-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.7;
+}
+
+.jv-toggle:hover {
+  background: var(--bg-hover);
+  border-radius: 3px;
+}
+
+.jv-arrow {
+  color: var(--text-secondary);
+  transition: transform var(--transition);
+  flex-shrink: 0;
+}
+
+.jv-arrow.open {
+  transform: rotate(90deg);
+}
+
+.jv-raw {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text);
+}

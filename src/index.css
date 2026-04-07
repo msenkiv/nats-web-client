@@ -1,0 +1,112 @@
+:root,
+[data-theme='dark'] {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-tertiary: #1a1a25;
+  --bg-hover: #22222f;
+  --bg-active: #2a2a3a;
+  --border: #2a2a3a;
+  --border-light: #3a3a4a;
+  --text: #e8e8f0;
+  --text-secondary: #9898a8;
+  --text-muted: #686878;
+  --accent: #6c5ce7;
+  --accent-light: #a29bfe;
+  --accent-bg: rgba(108, 92, 231, 0.1);
+  --green: #00d2a0;
+  --green-bg: rgba(0, 210, 160, 0.1);
+  --red: #ff6b6b;
+  --red-bg: rgba(255, 107, 107, 0.1);
+  --orange: #ffa94d;
+  --orange-bg: rgba(255, 169, 77, 0.1);
+  --blue: #74b9ff;
+  --blue-bg: rgba(116, 185, 255, 0.1);
+  --purple: #a29bfe;
+  --yellow: #ffd93d;
+  --editor-bg: #0a0a0f;
+  --radius: 8px;
+  --radius-sm: 6px;
+  --radius-lg: 12px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+  --font-sans: 'Inter', -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --transition: 0.15s ease;
+}
+
+[data-theme='light'] {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fb;
+  --bg-tertiary: #eef0f4;
+  --bg-hover: #e4e7ec;
+  --bg-active: #d8dce4;
+  --border: #d0d5dd;
+  --border-light: #b8bfc9;
+  --text: #1a1a2e;
+  --text-secondary: #5a5a72;
+  --text-muted: #8888a0;
+  --accent: #5b4cdb;
+  --accent-light: #6c5ce7;
+  --accent-bg: rgba(91, 76, 219, 0.08);
+  --green: #00a67d;
+  --green-bg: rgba(0, 166, 125, 0.08);
+  --red: #e53e3e;
+  --red-bg: rgba(229, 62, 62, 0.08);
+  --orange: #dd8800;
+  --orange-bg: rgba(221, 136, 0, 0.08);
+  --blue: #3182ce;
+  --blue-bg: rgba(49, 130, 206, 0.08);
+  --purple: #6c5ce7;
+  --yellow: #d69e2e;
+  --editor-bg: #ffffff;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);
+  color: var(--text);
+  height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-light);
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
